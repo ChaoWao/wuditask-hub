@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABefyoQw",
-  "current": "WDX-5C3CE1D85767496E948EDB18",
+  "current": null,
   "runs": {
     "WDX-5C3CE1D85767496E948EDB18": {
       "actor_id": "26245345",
@@ -11,9 +11,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "2e2fdccc45e04bb3b6ae898c2165347b",
       "run_id": "WDX-5C3CE1D85767496E948EDB18",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-19T12:15:39Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-19T12:34:47Z",
+      "disposition": "paused",
+      "checkpoint": "Pushed 8134a6295 and opened #3793 for A5 HBG, first error and queued Torch stream probes. Wheel and both simulators verified. CI running. Hardware performance, external stream evidence and separate cross-machine and reuse acceptance remain open. No separate hardware tasks submitted.",
+      "finish": {
+        "checkpoint": "Pushed 8134a6295 and opened #3793 for A5 HBG, first error and queued Torch stream probes. Wheel and both simulators verified. CI running. Hardware performance, external stream evidence and separate cross-machine and reuse acceptance remain open. No separate hardware tasks submitted.",
+        "outcome": "paused"
+      },
+      "stop_verified": false
     }
   }
 }
