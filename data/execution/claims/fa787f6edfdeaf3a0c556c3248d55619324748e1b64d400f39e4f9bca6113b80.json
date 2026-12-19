@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABV_Mtuw",
-  "current": "WDX-624E76401115462BBCF3D354",
+  "current": null,
   "runs": {
     "WDX-C00F18AB714E42868CED41F5": {
       "actor_id": "26245345",
@@ -31,11 +31,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "d350f5136f3f4522b26f601bb1308277",
       "run_id": "WDX-624E76401115462BBCF3D354",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-19T13:12:27Z",
       "receipts": {},
-      "checkpoint": "Pushed original zxx0288 fork #3548 with exact lease from 73c1c9e1f to 14750e889. Merge-tree clean with 93f1a1cf0. Postcommit normal install partial wheel SHA 8fd220204440, full build_commit matches. 514 CPU CTest targets pass. Worker CPU suite 1879 passed, 3 optional mpi4py skips, 11 deselected. Explicit gates and simulated expiry replace narrow elapsed limits. Standard CI 50493573959 in progress. Prior review requests remain.",
-      "checkpoint_at": "2026-12-19T13:36:20Z"
+      "checkpoint": "PR #3548 published 14750e889172301a42ee12fcfb5cf19832964688 on original fork. Fixed framework release queries and mixed close retry with cached errors. Tests use explicit events and a simulated deadline, no tight elapsed caps. Postcommit normal wheel build stamp verified, local CPU CTest 514 passed and Python Worker 1879 passed (3 MPI skips, 11 deselected). Standard CI 50493573959 and docs 50493573911 completed success at exact head, 17 successful checks, only deploy and CodeRabbit skipped. No open inline threads. Prior CHANGES_REQUESTED remains for reviewer. No merge, no posted reply.",
+      "checkpoint_at": "2026-12-19T13:36:20Z",
+      "released_at": "2026-12-19T14:11:48Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "PR #3548 published 14750e889172301a42ee12fcfb5cf19832964688 on original fork. Fixed framework release queries and mixed close retry with cached errors. Tests use explicit events and a simulated deadline, no tight elapsed caps. Postcommit normal wheel build stamp verified, local CPU CTest 514 passed and Python Worker 1879 passed (3 MPI skips, 11 deselected). Standard CI 50493573959 and docs 50493573911 completed success at exact head, 17 successful checks, only deploy and CodeRabbit skipped. No open inline threads. Prior CHANGES_REQUESTED remains for reviewer. No merge, no posted reply.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
