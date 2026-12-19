@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABVzRAWA",
-  "current": "WDX-CC672E2291CC49D6B1DC2851",
+  "current": null,
   "runs": {
     "WDX-CC672E2291CC49D6B1DC2851": {
       "actor_id": "26245345",
@@ -11,9 +11,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "f6ae20b1871f438e90d6df7ede678f2d",
       "run_id": "WDX-CC672E2291CC49D6B1DC2851",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-19T12:15:15Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-19T12:34:27Z",
+      "disposition": "completed",
+      "checkpoint": "PR #3533 pushed to original fork 4b83b19f5 on b76d3a8e3. Caller rollback, release and close races tested. Merged locally with #3548 using the absolute deadline and keeping post-park checks, 23 CPU targets passed. Two hunks in chip_run_lane.cpp need reconciliation when either merges. Standard PR CI running.",
+      "finish": {
+        "checkpoint": "PR #3533 pushed to original fork 4b83b19f5 on b76d3a8e3. Caller rollback, release and close races tested. Merged locally with #3548 using the absolute deadline and keeping post-park checks, 23 CPU targets passed. Two hunks in chip_run_lane.cpp need reconciliation when either merges. Standard PR CI running.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
