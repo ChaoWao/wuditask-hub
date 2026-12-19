@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABV_Mtuw",
-  "current": "WDX-C00F18AB714E42868CED41F5",
+  "current": null,
   "runs": {
     "WDX-C00F18AB714E42868CED41F5": {
       "actor_id": "26245345",
@@ -11,9 +11,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "42e46b3eea884c0f971dd09a665e571f",
       "run_id": "WDX-C00F18AB714E42868CED41F5",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-19T12:14:44Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-19T12:34:06Z",
+      "disposition": "completed",
+      "checkpoint": "PR #3548 pushed to original fork 73c1c9e1f. Bounded framework retirement and explicit waits tested, Python and native tests plus hooks passed. Standard PR CI still running. Existing changes-requested review remains.",
+      "finish": {
+        "checkpoint": "PR #3548 pushed to original fork 73c1c9e1f. Bounded framework retirement and explicit waits tested, Python and native tests plus hooks passed. Standard PR CI still running. Existing changes-requested review remains.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
