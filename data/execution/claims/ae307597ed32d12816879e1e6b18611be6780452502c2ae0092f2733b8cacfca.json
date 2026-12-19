@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABYQ1Tcw",
-  "current": "WDX-5CF0B786C73D4DE0A1BC737C",
+  "current": null,
   "runs": {
     "WDX-5CF0B786C73D4DE0A1BC737C": {
       "actor_id": "26245345",
@@ -11,9 +11,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "7a4f43239f5e4bbc9dc64ff8a2acef01",
       "run_id": "WDX-5CF0B786C73D4DE0A1BC737C",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-19T14:35:47Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-19T15:33:39Z",
+      "disposition": "paused",
+      "checkpoint": "PR 3793 updated on original fork to 764f4dbe37324a77079617d3d14cdec82bb2619b with Python 3.9 zip fix and A5 AIC batch window hardware UT. Standard CI 50502378124 attempt 2 is 14/16. A5 hardware window, Program and A2/A3 framework pass. CPU-only sim retry passed after pytest-current ENOENT. No further runs active. A5 framework job 155829033196 and A5 model job 155829033204 were refused before execution by runner resource maintenance. Auto approval rejected rerunning hardware, await explicit user authorization to retry only these two via standard CI. No standalone NPU tests or benchmarks. Logs in /tmp/3793-fb-5CF0B786.",
+      "finish": {
+        "checkpoint": "PR 3793 updated on original fork to 764f4dbe37324a77079617d3d14cdec82bb2619b with Python 3.9 zip fix and A5 AIC batch window hardware UT. Standard CI 50502378124 attempt 2 is 14/16. A5 hardware window, Program and A2/A3 framework pass. CPU-only sim retry passed after pytest-current ENOENT. No further runs active. A5 framework job 155829033196 and A5 model job 155829033204 were refused before execution by runner resource maintenance. Auto approval rejected rerunning hardware, await explicit user authorization to retry only these two via standard CI. No standalone NPU tests or benchmarks. Logs in /tmp/3793-fb-5CF0B786.",
+        "outcome": "paused"
+      },
+      "stop_verified": false
     }
   }
 }
