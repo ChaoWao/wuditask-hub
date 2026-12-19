@@ -34,8 +34,8 @@
       "state": "active",
       "acquired_at": "2026-12-19T13:12:27Z",
       "receipts": {},
-      "checkpoint": "Base f5c3747fc, #3548 second review. Two deterministic native tests failed before and passed after publishing framework release proof. Mixed close cached failure red/green confirmed with virtual time. Integration in simpler-3548-1219, CPU suite and hooks pending. No push yet.",
-      "checkpoint_at": "2026-12-19T13:21:34Z"
+      "checkpoint": "Pushed original zxx0288 fork #3548 with exact lease from 73c1c9e1f to 14750e889. Merge-tree clean with 93f1a1cf0. Postcommit normal install partial wheel SHA 8fd220204440, full build_commit matches. 514 CPU CTest targets pass. Worker CPU suite 1879 passed, 3 optional mpi4py skips, 11 deselected. Explicit gates and simulated expiry replace narrow elapsed limits. Standard CI 50493573959 in progress. Prior review requests remain.",
+      "checkpoint_at": "2026-12-19T13:36:20Z"
     }
   }
 }
