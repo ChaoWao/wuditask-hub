@@ -56,8 +56,8 @@
       "state": "active",
       "acquired_at": "2026-12-20T10:40:36Z",
       "receipts": {},
-      "checkpoint": "Pushed 8a92e9020 to #3811 with sparse EXIT and SPMD test fixes following 211899296. Normal clean=true A5 wheel 29f0c480 installed and 15 assets verified, probes compiled. All 6 authorized A5DT perf runs at base/old/211899296 consumed, results in PR. Monitoring standard CI 50620734370.",
-      "checkpoint_at": "2026-12-20T11:48:37Z"
+      "checkpoint": "8a92e9020 passed A5 onboard including 8 former failures and interleaving, framework stream errors 507018/507011 and hardware UT. The only failure was an out-of-date Python assertion reproduced and corrected. #3811 updated to aaa150b92, A5 wheel 48133355 clean and verified. Standard CI 50624121563 active.",
+      "checkpoint_at": "2026-12-20T12:20:29Z"
     }
   }
 }
