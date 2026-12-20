@@ -13,7 +13,9 @@
       "run_id": "WDX-C88479BF7E784AAF810E3D3A",
       "state": "active",
       "acquired_at": "2026-12-20T06:02:06Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Integrated three A5 HBG changes on 3be61e034. CPU interleaved publication and failed-drain protections verified. A5 simulator stable-key tests passed. Full suites and A5 package in progress.",
+      "checkpoint_at": "2026-12-20T06:16:16Z"
     }
   }
 }
