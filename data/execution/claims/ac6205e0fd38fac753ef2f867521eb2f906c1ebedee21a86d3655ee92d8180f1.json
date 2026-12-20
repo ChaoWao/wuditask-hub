@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-C88479BF7E784AAF810E3D3A",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -11,11 +11,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "d4be3bb649e54b88ace2d788d0774660",
       "run_id": "WDX-C88479BF7E784AAF810E3D3A",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-20T06:02:06Z",
       "receipts": {},
-      "checkpoint": "A5 HBG replay, indirect input lifetimes/relocation and offline Calendar implemented in one worktree. CTest no_hardware, both simulator suites and A5 normal wheel install with linked resident and full probes checked. Python unit suite running.",
-      "checkpoint_at": "2026-12-20T06:26:17Z"
+      "checkpoint": "Local implementation #3738 at 4fb8561a1379c31586dc6aee5e8422a976cc6de1 on feat/hbg-resident-replay-3738. Normal hooks, 537 CTest, CPU Python suite with 40 initial environment failures individually confirmed passing on corrected setup, A5 and A2/A3 sim, clean A5 wheel ada77d68 with matching bindings and linked probes. No external PR or device task. Actual ACL replay bytes and timing await hardware validation.",
+      "checkpoint_at": "2026-12-20T06:26:17Z",
+      "released_at": "2026-12-20T06:39:53Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "Local implementation #3738 at 4fb8561a1379c31586dc6aee5e8422a976cc6de1 on feat/hbg-resident-replay-3738. Normal hooks, 537 CTest, CPU Python suite with 40 initial environment failures individually confirmed passing on corrected setup, A5 and A2/A3 sim, clean A5 wheel ada77d68 with matching bindings and linked probes. No external PR or device task. Actual ACL replay bytes and timing await hardware validation.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
