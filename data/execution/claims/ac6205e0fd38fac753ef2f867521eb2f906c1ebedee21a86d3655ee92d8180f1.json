@@ -34,7 +34,9 @@
       "run_id": "WDX-25DF4B6A2B45418EB3092DA7",
       "state": "active",
       "acquired_at": "2026-12-20T08:36:02Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Pushed 51ab78de4 on a0a97a2ba to ChaoWao/simpler-fork:feat/hbg-resident-replay-3738. PR https://github.com/hw-native-sys/simpler/pull/3811 standard CI https://github.com/hw-native-sys/simpler/actions/runs/50602835205. Verified post-rebase host tests, clean wheel cfefad49, matching A5 probes. Checking st-onboard-a5 logs for actual test_hbg_resident_metadata_survives_interleaved_runs result.",
+      "checkpoint_at": "2026-12-20T08:40:04Z"
     }
   }
 }
