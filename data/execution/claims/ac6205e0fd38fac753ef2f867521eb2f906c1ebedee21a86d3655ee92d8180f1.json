@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-25DF4B6A2B45418EB3092DA7",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -32,11 +32,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "a9c71fa682e9458e996fda8262ee2a48",
       "run_id": "WDX-25DF4B6A2B45418EB3092DA7",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-20T08:36:02Z",
       "receipts": {},
-      "checkpoint": "Pushed 51ab78de4 on a0a97a2ba to ChaoWao/simpler-fork:feat/hbg-resident-replay-3738. PR https://github.com/hw-native-sys/simpler/pull/3811 standard CI https://github.com/hw-native-sys/simpler/actions/runs/50602835205. Verified post-rebase host tests, clean wheel cfefad49, matching A5 probes. Checking st-onboard-a5 logs for actual test_hbg_resident_metadata_survives_interleaved_runs result.",
-      "checkpoint_at": "2026-12-20T08:40:04Z"
+      "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/3811 for #3738. Head 51ab78de4a4ea59716dcc02752a7672135170515, test merge 34486a412f9477b9d6c573cca3018c67fea97ddc. Standard CI 50602835205 attempt 1 passed 16/16. A5 onboard job 156141998455 interleaved resident case PASS 7.6s device 7, HBG 9/9. Framework A5 HBG 3/3 job 156141998426, UT A5 job 156141998348 passed. Matched rollback note and evidence in body. PR open, review required. No merge or closure.",
+      "checkpoint_at": "2026-12-20T08:40:04Z",
+      "released_at": "2026-12-20T08:53:45Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/3811 for #3738. Head 51ab78de4a4ea59716dcc02752a7672135170515, test merge 34486a412f9477b9d6c573cca3018c67fea97ddc. Standard CI 50602835205 attempt 1 passed 16/16. A5 onboard job 156141998455 interleaved resident case PASS 7.6s device 7, HBG 9/9. Framework A5 HBG 3/3 job 156141998426, UT A5 job 156141998348 passed. Matched rollback note and evidence in body. PR open, review required. No merge or closure.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
