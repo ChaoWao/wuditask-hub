@@ -55,7 +55,9 @@
       "run_id": "WDX-56ACCD8E01D749619ECAA48E",
       "state": "active",
       "acquired_at": "2026-12-20T10:40:36Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Updated #3811 to 211899296. Verified six serial A5DT runs on one card (ABCCBA) for branch base, old opt-in and direct arguments. All outputs matched. Clean pinned Release A5 wheel installed, HBG probes compiled. Standard CI 50617082633 under review.",
+      "checkpoint_at": "2026-12-20T11:14:08Z"
     }
   }
 }
