@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-20T06:02:06Z",
       "receipts": {},
-      "checkpoint": "Integrated three A5 HBG changes on 3be61e034. CPU interleaved publication and failed-drain protections verified. A5 simulator stable-key tests passed. Full suites and A5 package in progress.",
-      "checkpoint_at": "2026-12-20T06:16:16Z"
+      "checkpoint": "A5 HBG replay, indirect input lifetimes/relocation and offline Calendar implemented in one worktree. CTest no_hardware, both simulator suites and A5 normal wheel install with linked resident and full probes checked. Python unit suite running.",
+      "checkpoint_at": "2026-12-20T06:26:17Z"
     }
   }
 }
