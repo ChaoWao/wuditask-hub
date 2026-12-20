@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-56ACCD8E01D749619ECAA48E",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -53,11 +53,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "7570c7d1f493407e9fab66a023cc63a5",
       "run_id": "WDX-56ACCD8E01D749619ECAA48E",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-20T10:40:36Z",
       "receipts": {},
-      "checkpoint": "8a92e9020 passed A5 onboard including 8 former failures and interleaving, framework stream errors 507018/507011 and hardware UT. The only failure was an out-of-date Python assertion reproduced and corrected. #3811 updated to aaa150b92, A5 wheel 48133355 clean and verified. Standard CI 50624121563 active.",
-      "checkpoint_at": "2026-12-20T12:20:29Z"
+      "checkpoint": "Delivered A5 direct launch arguments in #3811 aaa150b92, removed resident opt-in. Completed six authorized A5DT same-card runs ABCCBA on a0a97a2ba/51ab78de4/211899296 before EXIT correction. Measurements and limitations in PR. Installed clean A5 wheel 48133355 and checked probes. CI 50624121563 passed 15/16 including onboard regression and A5 UT. Framework task never got devices in 2100s, no rerun. 8a92e9020 with identical src passed framework. No process pending, PR open.",
+      "checkpoint_at": "2026-12-20T12:20:29Z",
+      "released_at": "2026-12-20T13:20:05Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "Delivered A5 direct launch arguments in #3811 aaa150b92, removed resident opt-in. Completed six authorized A5DT same-card runs ABCCBA on a0a97a2ba/51ab78de4/211899296 before EXIT correction. Measurements and limitations in PR. Installed clean A5 wheel 48133355 and checked probes. CI 50624121563 passed 15/16 including onboard regression and A5 UT. Framework task never got devices in 2100s, no rerun. 8a92e9020 with identical src passed framework. No process pending, PR open.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
