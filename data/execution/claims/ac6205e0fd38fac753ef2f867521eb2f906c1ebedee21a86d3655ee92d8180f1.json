@@ -56,8 +56,8 @@
       "state": "active",
       "acquired_at": "2026-12-20T10:40:36Z",
       "receipts": {},
-      "checkpoint": "Updated #3811 to 211899296. Verified six serial A5DT runs on one card (ABCCBA) for branch base, old opt-in and direct arguments. All outputs matched. Clean pinned Release A5 wheel installed, HBG probes compiled. Standard CI 50617082633 under review.",
-      "checkpoint_at": "2026-12-20T11:14:08Z"
+      "checkpoint": "Pushed 8a92e9020 to #3811 with sparse EXIT and SPMD test fixes following 211899296. Normal clean=true A5 wheel 29f0c480 installed and 15 assets verified, probes compiled. All 6 authorized A5DT perf runs at base/old/211899296 consumed, results in PR. Monitoring standard CI 50620734370.",
+      "checkpoint_at": "2026-12-20T11:48:37Z"
     }
   }
 }
