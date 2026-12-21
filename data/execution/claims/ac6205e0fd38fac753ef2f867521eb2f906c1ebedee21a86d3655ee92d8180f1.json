@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-C7BF2C8044E7490A91C1DED0",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -155,11 +155,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "f116e39032a6437a8a3622d8cb21f0b1",
       "run_id": "WDX-C7BF2C8044E7490A91C1DED0",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-21T02:59:42Z",
       "receipts": {},
-      "checkpoint": "PR #3827 6a0af89eb on a63591e6 pushed and guarded description updated. All three zxx0288 follow-ups addressed, latest SDK stub probes 2+2 green. Same-card 4f102a6d vs 857ada8b A5DT task_20261221_113554_104602325986 + task_20261221_114037_1230247703 passed; 65536 old candidate failure preserved, no extra run. CI 50723778292 in progress. Upstream FIFO selection fix #3826 still pending.",
-      "checkpoint_at": "2026-12-21T03:54:09Z"
+      "checkpoint": "User merged #3827 to main ba142172e atop #3826. Tested tree 2575352d matches exactly, 49/49 local FIFO/MPI/coverage UT including historical FIFO failure. A5 direct-image interleaving, framework (3 HBG capture, 35 eager), models, both platform UT passed in CI 50723778292 on PR 6a0af89eb. Same-card data and limits in PR body. No extra 65536 rerun, no outstanding writers or device tasks.",
+      "checkpoint_at": "2026-12-21T03:54:09Z",
+      "released_at": "2026-12-21T04:35:22Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "User merged #3827 to main ba142172e atop #3826. Tested tree 2575352d matches exactly, 49/49 local FIFO/MPI/coverage UT including historical FIFO failure. A5 direct-image interleaving, framework (3 HBG capture, 35 eager), models, both platform UT passed in CI 50723778292 on PR 6a0af89eb. Same-card data and limits in PR body. No extra 65536 rerun, no outstanding writers or device tasks.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
