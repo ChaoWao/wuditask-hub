@@ -158,8 +158,8 @@
       "state": "active",
       "acquired_at": "2026-12-21T02:59:42Z",
       "receipts": {},
-      "checkpoint": "PR #3827 at 46427aa30. Fixed A5 SSBUF null representation after 65536 trial, captured the error and machine code. Handling zxx0288 review on watchdog overrides, shutdown and new packet reuse. Original main benchmarks completed, holding untouched 128 and 65535 runs for final commit.",
-      "checkpoint_at": "2026-12-21T03:34:39Z"
+      "checkpoint": "PR #3827 6a0af89eb on a63591e6 pushed and guarded description updated. All three zxx0288 follow-ups addressed, latest SDK stub probes 2+2 green. Same-card 4f102a6d vs 857ada8b A5DT task_20261221_113554_104602325986 + task_20261221_114037_1230247703 passed; 65536 old candidate failure preserved, no extra run. CI 50723778292 in progress. Upstream FIFO selection fix #3826 still pending.",
+      "checkpoint_at": "2026-12-21T03:54:09Z"
     }
   }
 }
