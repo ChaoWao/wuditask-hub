@@ -158,8 +158,8 @@
       "state": "active",
       "acquired_at": "2026-12-21T02:59:42Z",
       "receipts": {},
-      "checkpoint": "Integrated static calendar packet and four review items. Baseline A5DT 128 tasks passed. Checking startup failure guards and boundary benchmarks.",
-      "checkpoint_at": "2026-12-21T03:13:34Z"
+      "checkpoint": "c90816e77 on 286ec0e5d after normal hooks. Verified HBG packet retention, both descriptor limits and no-copy submission on CPU. Main A5DT 128, 65535 and 65536 done, c90816e77 device build started.",
+      "checkpoint_at": "2026-12-21T03:19:22Z"
     }
   }
 }
