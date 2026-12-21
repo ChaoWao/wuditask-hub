@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-2B321EF425874D2599D88C49",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -74,9 +74,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "2a56e4e1ac584c69afab77afbc84f48b",
       "run_id": "WDX-2B321EF425874D2599D88C49",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-21T00:49:09Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-21T00:57:34Z",
+      "disposition": "completed",
+      "checkpoint": "PR #3811 aaa150b92. Only st-framework-a5 was rerun after the previous no-allocation timeout. CI 50624121563 attempt 2 all 16 jobs passed. Job 156456781455 verified 69/69 A5 torch_npu tests on d4689d4df from installed assets with matching plan digest, both queue settings and both runtimes. Updated stale CI paragraph only. No commit, no manual runs, PR open awaiting review.",
+      "finish": {
+        "checkpoint": "PR #3811 aaa150b92. Only st-framework-a5 was rerun after the previous no-allocation timeout. CI 50624121563 attempt 2 all 16 jobs passed. Job 156456781455 verified 69/69 A5 torch_npu tests on d4689d4df from installed assets with matching plan digest, both queue settings and both runtimes. Updated stale CI paragraph only. No commit, no manual runs, PR open awaiting review.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
