@@ -178,7 +178,9 @@
       "run_id": "WDX-87C55D9C6B254969A9FA76DC",
       "state": "active",
       "acquired_at": "2026-12-21T05:12:06Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Borrowed Kernel eager lane and checked external storage implemented. Direct coverage includes pressure, rollback, failed predecessor, HOST control exclusion. Main A5 installed in isolation. PR checks in preparation.",
+      "checkpoint_at": "2026-12-21T05:27:02Z"
     }
   }
 }
