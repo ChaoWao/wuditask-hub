@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-87C55D9C6B254969A9FA76DC",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -176,11 +176,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "b0028026f4364a588219d1b3a8091e1d",
       "run_id": "WDX-87C55D9C6B254969A9FA76DC",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-21T05:12:06Z",
       "receipts": {},
-      "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/3842 ce1614afd on c2c77163d. All six approved A5DT card 4 tasks consumed, passed ABBA and 2 proof series. B host table rewritten before A end 12/12, full interval confirmed independently 3/12. Pair 5787.03 to 5096.04 us. Raw evidence docs-kernel-mode/reviews/kernel-submit-1221/bench/results. First CI 15 green, ut-a5 two rtSetDevice failures (one 507033), only failed standard job rerunning 156571687799. No further A5 benchmarks or retries authorized.",
-      "checkpoint_at": "2026-12-21T06:06:27Z"
+      "checkpoint": "PR https://github.com/hw-native-sys/simpler/pull/3842 at ce1614afd based on c2c77163d, body updated and verified. Open, reviewer approval required. CI 50735905418 success 16/16, first ut-a5 had two rtSetDevice failures, only ut-a5 retried on another runner and 95 passed. No definitive cause. All six A5DT card 4 tasks complete, no remaining budget. Median pair 5787.03 to 5096.04 us. All 12 PR traces verified host-side relocation before A end, 3 strictly within A by individual bounds. Evidence docs-kernel-mode/reviews/kernel-submit-1221/RESULTS.md and timeline.html. No background work, no merge, assignment or issue state change.",
+      "checkpoint_at": "2026-12-21T06:06:27Z",
+      "released_at": "2026-12-21T06:12:17Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "PR https://github.com/hw-native-sys/simpler/pull/3842 at ce1614afd based on c2c77163d, body updated and verified. Open, reviewer approval required. CI 50735905418 success 16/16, first ut-a5 had two rtSetDevice failures, only ut-a5 retried on another runner and 95 passed. No definitive cause. All six A5DT card 4 tasks complete, no remaining budget. Median pair 5787.03 to 5096.04 us. All 12 PR traces verified host-side relocation before A end, 3 strictly within A by individual bounds. Evidence docs-kernel-mode/reviews/kernel-submit-1221/RESULTS.md and timeline.html. No background work, no merge, assignment or issue state change.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
