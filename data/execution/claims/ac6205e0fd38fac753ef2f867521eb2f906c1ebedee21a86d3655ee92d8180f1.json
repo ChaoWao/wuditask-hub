@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-9B7B3A78C46147B2B43E8FA9",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -94,11 +94,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "1a01a0a61cff4dd2b360b40bc67f33d2",
       "run_id": "WDX-9B7B3A78C46147B2B43E8FA9",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-21T01:31:16Z",
       "receipts": {},
-      "checkpoint": "A5DT card 0 task_20261221_093710_274454231682 passed 256 RTS relocations for each of recorded A and eager B sharing the same workspace. Implemented ordinary HBG packet vectors on main c9499f190 as 5fa3cdd40, normal hooks passed. Same-parent baseline 12f289c44 and new build prepared for A/B/B/A. No extra hardware runs.",
-      "checkpoint_at": "2026-12-21T01:54:35Z"
+      "checkpoint": "PR #3811 updated to 5fa3cdd40 on c9499f190, normal hooks and installed clean A5 wheel verified. Probe and single-card A/B/B/A complete, 221 vectors per pass. Steady replay mean 299.21 to 344.38 us, P95 309.72 to 496.40 us. Added 44.08 us between async return and stream sync, root cause open. Reported on PR, recommend holding merge. Standard CI 50710770783 continuing, no additional device runs or writers pending. No merge or issue closure.",
+      "checkpoint_at": "2026-12-21T01:54:35Z",
+      "released_at": "2026-12-21T02:04:50Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "PR #3811 updated to 5fa3cdd40 on c9499f190, normal hooks and installed clean A5 wheel verified. Probe and single-card A/B/B/A complete, 221 vectors per pass. Steady replay mean 299.21 to 344.38 us, P95 309.72 to 496.40 us. Added 44.08 us between async return and stream sync, root cause open. Reported on PR, recommend holding merge. Standard CI 50710770783 continuing, no additional device runs or writers pending. No merge or issue closure.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
