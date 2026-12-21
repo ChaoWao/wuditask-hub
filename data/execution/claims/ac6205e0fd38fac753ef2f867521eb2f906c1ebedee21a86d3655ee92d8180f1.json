@@ -179,8 +179,8 @@
       "state": "active",
       "acquired_at": "2026-12-21T05:12:06Z",
       "receipts": {},
-      "checkpoint": "PR https://github.com/hw-native-sys/simpler/pull/3842 at ce1614afd2c491382955dd7f643ad42d5aaf2e6a based on c2c77163d. C++ 539, Python 455 and separate 8 SDK ABI host tests passed. Standard CI 50735905418 underway. Installed two independent matching A5 wheels; same-card budget choice outstanding, no device tasks submitted.",
-      "checkpoint_at": "2026-12-21T05:36:45Z"
+      "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/3842 ce1614afd on c2c77163d. All six approved A5DT card 4 tasks consumed, passed ABBA and 2 proof series. B host table rewritten before A end 12/12, full interval confirmed independently 3/12. Pair 5787.03 to 5096.04 us. Raw evidence docs-kernel-mode/reviews/kernel-submit-1221/bench/results. First CI 15 green, ut-a5 two rtSetDevice failures (one 507033), only failed standard job rerunning 156571687799. No further A5 benchmarks or retries authorized.",
+      "checkpoint_at": "2026-12-21T06:06:27Z"
     }
   }
 }
