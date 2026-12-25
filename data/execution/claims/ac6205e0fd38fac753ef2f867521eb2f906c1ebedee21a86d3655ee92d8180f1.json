@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-A2C1D775B9674EB38A7D1E23",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -277,9 +277,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "5a4b133dd7b64efdb39c8a3a362f4070",
       "run_id": "WDX-A2C1D775B9674EB38A7D1E23",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T12:56:57Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T13:20:37Z",
+      "disposition": "completed",
+      "checkpoint": "A5 HBG gap parallel local experiments complete. Main afeb9b02a, entry 21a289ac4, prefetch 1461651ab, exit 9dcdb9bd7, local entry+exit c7826b20f on perf/a5-gap-joint-1225. A5DT card4 default ABBA 384 pairs per arm 57.970 vs 57.558 us with inconsistent direction, no performance recommendation. CPU, TSAN and hooks verified. No push, issue change or PR. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-gap-three-1225/FINDINGS.md",
+      "finish": {
+        "checkpoint": "A5 HBG gap parallel local experiments complete. Main afeb9b02a, entry 21a289ac4, prefetch 1461651ab, exit 9dcdb9bd7, local entry+exit c7826b20f on perf/a5-gap-joint-1225. A5DT card4 default ABBA 384 pairs per arm 57.970 vs 57.558 us with inconsistent direction, no performance recommendation. CPU, TSAN and hooks verified. No push, issue change or PR. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-gap-three-1225/FINDINGS.md",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
