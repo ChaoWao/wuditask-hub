@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-25D476D8C69F4553BA5E3BA0",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -217,9 +217,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "e8f97edca3ca43e583466d1cb3500f40",
       "run_id": "WDX-25D476D8C69F4553BA5E3BA0",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T10:58:30Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T11:17:02Z",
+      "disposition": "completed",
+      "checkpoint": "Local only fa3f347075fd4a4edd4dba7305b38ba323ca6dd0 on 538d5f31c, perf/aicpu-affinity-tls-1225. Normal hooks, TLS/gate/retirement tests, GCC15 TSAN, LLVM15 scan clean. A5DT 4 ABBA 768 prequeued pairs 73.810 to 58.680 us. Two probe runs isolate post-init 15.899 to 1.472 us. See a5-tls-1225/REPORT.md in 01a0b398 workspace. First outdated Worker harness stopped before launch, retained. All jobs finished. No push, PR or CI.",
+      "finish": {
+        "checkpoint": "Local only fa3f347075fd4a4edd4dba7305b38ba323ca6dd0 on 538d5f31c, perf/aicpu-affinity-tls-1225. Normal hooks, TLS/gate/retirement tests, GCC15 TSAN, LLVM15 scan clean. A5DT 4 ABBA 768 prequeued pairs 73.810 to 58.680 us. Two probe runs isolate post-init 15.899 to 1.472 us. See a5-tls-1225/REPORT.md in 01a0b398 workspace. First outdated Worker harness stopped before launch, retained. All jobs finished. No push, PR or CI.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
