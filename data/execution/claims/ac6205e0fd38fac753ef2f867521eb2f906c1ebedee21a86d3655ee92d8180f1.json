@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-C7699FA3DD8D468BBE8FA81C",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -297,9 +297,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "364497b44d494f37923e6ab81cb1d250",
       "run_id": "WDX-C7699FA3DD8D468BBE8FA81C",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T13:46:30Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T13:59:25Z",
+      "disposition": "completed",
+      "checkpoint": "A5DT card 4 prequeued HBG RunWall attribution complete on afeb9b02a. Six serial jobs released, 1152 steady pairs verified, 12000 raw platform callback records. Main w/ CANN tracing 39.504 us incl 0.314 same stream, 24.681 B TASK to last callback and 5.389 to RunWall. Probe separate. No product changes, push or PR. Raw records, hashes and report /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-runwall-bridge-1225/REPORT.md. No remaining workers.",
+      "finish": {
+        "checkpoint": "A5DT card 4 prequeued HBG RunWall attribution complete on afeb9b02a. Six serial jobs released, 1152 steady pairs verified, 12000 raw platform callback records. Main w/ CANN tracing 39.504 us incl 0.314 same stream, 24.681 B TASK to last callback and 5.389 to RunWall. Probe separate. No product changes, push or PR. Raw records, hashes and report /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-runwall-bridge-1225/REPORT.md. No remaining workers.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
