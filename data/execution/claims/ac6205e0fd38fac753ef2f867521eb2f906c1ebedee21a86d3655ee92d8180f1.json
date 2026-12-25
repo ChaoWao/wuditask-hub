@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-FAEA81D1FD344D25B222BD5A",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -317,9 +317,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "24449829c8f940afbf9b5b7ad43ff088",
       "run_id": "WDX-FAEA81D1FD344D25B222BD5A",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T14:01:41Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T14:35:22Z",
+      "disposition": "completed",
+      "checkpoint": "A5 HBG AICPU dispatch study complete. Local commit 150d5c8bb241e83b78d3fd328178ffa527c10062 on c6e56ebcc. Gated 2 callbacks for static vector packet calendars on driver FG 9581. Verified normal hooks, 27 targeted CPU tests, TMR build and same-card A5DT 4 ABBA. Default PGO prequeued mean gap 58.193 to 26.454 us chain, 58.852 to 26.441 us wide. 2 is current selection minimum. Local only, no PR or push. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-callbacks-1225/REPORT.md",
+      "finish": {
+        "checkpoint": "A5 HBG AICPU dispatch study complete. Local commit 150d5c8bb241e83b78d3fd328178ffa527c10062 on c6e56ebcc. Gated 2 callbacks for static vector packet calendars on driver FG 9581. Verified normal hooks, 27 targeted CPU tests, TMR build and same-card A5DT 4 ABBA. Default PGO prequeued mean gap 58.193 to 26.454 us chain, 58.852 to 26.441 us wide. 2 is current selection minimum. Local only, no PR or push. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-callbacks-1225/REPORT.md",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
