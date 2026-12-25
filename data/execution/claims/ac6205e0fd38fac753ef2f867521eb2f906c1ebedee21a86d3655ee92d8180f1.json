@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-6F0C81A280D4496C8160DE1F",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -257,9 +257,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "5bb3725474a24a0db8d1eeb504155a8d",
       "run_id": "WDX-6F0C81A280D4496C8160DE1F",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T12:19:51Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T12:42:33Z",
+      "disposition": "completed",
+      "checkpoint": "Verified same-stream A5DT 4 on merged afeb9b02a. Seven serialized task-submit runs completed, 1344 qualified pairs. READY before first poll for every probed pair. With matching probes overlap scheduling shortened B head 16.265 to 15.730 us but gap 58.686 to 58.638 us had no consistent improvement. Keep product unchanged. Local experimental delta, raw evidence and checks at /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-first-4018/REPORT.md. No push or new PR.",
+      "finish": {
+        "checkpoint": "Verified same-stream A5DT 4 on merged afeb9b02a. Seven serialized task-submit runs completed, 1344 qualified pairs. READY before first poll for every probed pair. With matching probes overlap scheduling shortened B head 16.265 to 15.730 us but gap 58.686 to 58.638 us had no consistent improvement. Keep product unchanged. Local experimental delta, raw evidence and checks at /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-first-4018/REPORT.md. No push or new PR.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
