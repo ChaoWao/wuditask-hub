@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABaGmAHA",
-  "current": "WDX-76C2DE82D09349EBB25BB6F8",
+  "current": null,
   "runs": {
     "WDX-76C2DE82D09349EBB25BB6F8": {
       "actor_id": "26245345",
@@ -11,9 +11,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "0963de6e49ad4f9dafe98a977869482e",
       "run_id": "WDX-76C2DE82D09349EBB25BB6F8",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-25T12:04:26Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-25T12:34:44Z",
+      "disposition": "completed",
+      "checkpoint": "PR 4018 merged afeb9b02a during retry of 2 scheduled checks on run 51777274066. UT passed attempt 2. A2A3sim job 160083520508 failed in Checkout target, 3 early EOF git fetch transfers and exit 128 before testing. No further changes or reruns after merge.",
+      "finish": {
+        "checkpoint": "PR 4018 merged afeb9b02a during retry of 2 scheduled checks on run 51777274066. UT passed attempt 2. A2A3sim job 160083520508 failed in Checkout target, 3 early EOF git fetch transfers and exit 128 before testing. No further changes or reruns after merge.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
