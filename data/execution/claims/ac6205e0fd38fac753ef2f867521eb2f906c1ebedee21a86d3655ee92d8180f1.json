@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": null,
+  "current": "WDX-CD5AC2BDF88B4AEAAC370ACC",
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -389,6 +389,18 @@
         "outcome": "completed"
       },
       "stop_verified": false
+    },
+    "WDX-CD5AC2BDF88B4AEAAC370ACC": {
+      "actor_id": "26245345",
+      "login": "ChaoWao",
+      "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
+      "url": "https://github.com/hw-native-sys/simpler/issues/3738",
+      "environment": "ec879f7c149b43f5976c316bc381c277",
+      "session": "419a8299fba745e7aeb860a2e6e59334",
+      "run_id": "WDX-CD5AC2BDF88B4AEAAC370ACC",
+      "state": "active",
+      "acquired_at": "2026-12-26T13:55:01Z",
+      "receipts": {}
     }
   }
 }
