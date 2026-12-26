@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-CD5AC2BDF88B4AEAAC370ACC",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -398,9 +398,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "419a8299fba745e7aeb860a2e6e59334",
       "run_id": "WDX-CD5AC2BDF88B4AEAAC370ACC",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-26T13:55:01Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-26T14:21:22Z",
+      "disposition": "completed",
+      "checkpoint": "DSpark 常驻双槽 A5 Graph 去除 Calendar 和调度状态两笔独立 H2D。本地 425ef1c2e，未推送。A5DT 0、1 卡六次通过，正常包间隔 116.41→112.63 us，AICPU 初始化 7.42 us。/data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-args-1226/REPORT.md",
+      "finish": {
+        "checkpoint": "DSpark 常驻双槽 A5 Graph 去除 Calendar 和调度状态两笔独立 H2D。本地 425ef1c2e，未推送。A5DT 0、1 卡六次通过，正常包间隔 116.41→112.63 us，AICPU 初始化 7.42 us。/data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-args-1226/REPORT.md",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
