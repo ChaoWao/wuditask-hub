@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-97463636A70241E5A7C1E813",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -378,9 +378,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "7c300e9070424ec6bab95067b86bc752",
       "run_id": "WDX-97463636A70241E5A7C1E813",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-26T13:18:54Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-26T13:45:24Z",
+      "disposition": "completed",
+      "checkpoint": "DSpark 常驻双槽 A5DT 0,1 同卡测量和拆解完成，main e95178320 与 f7ea22ca1 交叉对照均提前入队，间隔 115.43 到 129.30 微秒。结果、对齐明细及后续建议见 /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-gap-1226/REPORT.md。仅测量，无产品代码修改或推送。",
+      "finish": {
+        "checkpoint": "DSpark 常驻双槽 A5DT 0,1 同卡测量和拆解完成，main e95178320 与 f7ea22ca1 交叉对照均提前入队，间隔 115.43 到 129.30 微秒。结果、对齐明细及后续建议见 /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-gap-1226/REPORT.md。仅测量，无产品代码修改或推送。",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
