@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-217C7BFCDA004AC58124B549",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -357,11 +357,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "98af28aa431e42b5835299553494c5cb",
       "run_id": "WDX-217C7BFCDA004AC58124B549",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-26T11:49:28Z",
       "receipts": {},
-      "checkpoint": "本地 23deeb2a9 / f7ea22ca1，基线 e95178320，双线程计划按 A5 HBG 完整 FG 主线程拓扑选取，Program 与 Kernel 一致，PGO 与 Graph 诊断保活。正常 hooks 和本地 CPU 定向验证完成。准备 A5DT 三项同卡对照，未发布。",
-      "checkpoint_at": "2026-12-26T12:05:24Z"
+      "checkpoint": "本地 23deeb2a9 / f7ea22ca1，A5 HBG 双回调与 Calendar 解耦，SWA、C1A reindex 和 EP8 同卡完成。EP8 设备时间略降但整体周期增加，未证明端到端加速。DSpark 原记录 AICore 间隔均值 115.159 µs。报告 /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-general-1226/REPORT.md。未推送。",
+      "checkpoint_at": "2026-12-26T12:05:24Z",
+      "released_at": "2026-12-26T13:17:26Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "本地 23deeb2a9 / f7ea22ca1，A5 HBG 双回调与 Calendar 解耦，SWA、C1A reindex 和 EP8 同卡完成。EP8 设备时间略降但整体周期增加，未证明端到端加速。DSpark 原记录 AICore 间隔均值 115.159 µs。报告 /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-general-1226/REPORT.md。未推送。",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
