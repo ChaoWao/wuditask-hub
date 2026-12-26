@@ -359,7 +359,9 @@
       "run_id": "WDX-217C7BFCDA004AC58124B549",
       "state": "active",
       "acquired_at": "2026-12-26T11:49:28Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "本地 23deeb2a9 / f7ea22ca1，基线 e95178320，双线程计划按 A5 HBG 完整 FG 主线程拓扑选取，Program 与 Kernel 一致，PGO 与 Graph 诊断保活。正常 hooks 和本地 CPU 定向验证完成。准备 A5DT 三项同卡对照，未发布。",
+      "checkpoint_at": "2026-12-26T12:05:24Z"
     }
   }
 }
