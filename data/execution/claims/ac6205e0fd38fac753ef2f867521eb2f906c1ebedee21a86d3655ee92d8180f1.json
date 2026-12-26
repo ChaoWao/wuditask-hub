@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-C00AFD2A0C8C47C88557F4AC",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -337,9 +337,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "8460c1cf4def4c9594e74f41705a58d5",
       "run_id": "WDX-C00AFD2A0C8C47C88557F4AC",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-26T08:35:24Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-26T09:20:10Z",
+      "disposition": "completed",
+      "checkpoint": "A5 #3738 followup completed locally on perf/a5-static-calendar-common-1226. d811ac4af shares static Calendar pair across task types and modes, 5f1b8d9f0 retains Program samples until feedback. Both on 91204539b. Default kernel AIC/MIX/hybrid gaps 56.79/57.26/58.39 to 27.67/27.94/25.31 us. 13 A5DT 4 task-submit jobs complete and released. No push, PR, CI or active processes. /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-combined-1226/REPORT.md",
+      "finish": {
+        "checkpoint": "A5 #3738 followup completed locally on perf/a5-static-calendar-common-1226. d811ac4af shares static Calendar pair across task types and modes, 5f1b8d9f0 retains Program samples until feedback. Both on 91204539b. Default kernel AIC/MIX/hybrid gaps 56.79/57.26/58.39 to 27.67/27.94/25.31 us. 13 A5DT 4 task-submit jobs complete and released. No push, PR, CI or active processes. /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/a5-combined-1226/REPORT.md",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
