@@ -13,7 +13,9 @@
       "run_id": "WDX-E4280ACD45F3455BBDA415DA",
       "state": "active",
       "acquired_at": "2026-12-27T09:50:52Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Posted and verified #3933 comment 8117334756. Local one-shot watcher ~/.local/state/simpler-close-3933-after-4059/follow.py only closes unchanged #3933 after GitHub confirms #4059 merged into main. Review of #4059 is read-only.",
+      "checkpoint_at": "2026-12-27T09:56:57Z"
     }
   }
 }
