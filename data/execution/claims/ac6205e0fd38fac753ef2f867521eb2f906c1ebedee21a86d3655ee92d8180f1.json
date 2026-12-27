@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-82297C5023A74DEC917EFF26",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -458,11 +458,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "7fc7a8c854f84a5092c0764fd92f0a4d",
       "run_id": "WDX-82297C5023A74DEC917EFF26",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T04:35:12Z",
       "receipts": {},
-      "checkpoint": "After #4051 merged with URMA changes at 72f4b7b91, integrated and tested cleanup on gate rejection in ab567dac0 on perf/a5-overlap-4051-1227. Original trial branch perf/a5-overlap-1227 4ecdb5743 retained. WDX owner only submits on A5DT 0,1 serial. Original ABC CBA online complete with gaps 116.867,108.499,83.141 us. Original fixed + profile queue serial active; merged runs in separate directory -merged planned BC CB + fixed and profiles after previous finishes. Local data /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/PLAN.md. Do not push.",
-      "checkpoint_at": "2026-12-27T05:05:01Z"
+      "checkpoint": "Local only perf/a5-overlap-4051-1227 ab567dac0 on merged #4051 72f4b7b91 with #3933-style Graph binding and rejection cleanup. Independent review, 100 host test executables, 43 sim cases passed. All A5DT 0,1 serial tasks complete and released. Merged vs final online gap -25.188 us, AICore +43.746 us, cycle +19.698 us. Matched-plan gap -26.720 us, AICore -9.875 us, cycle -37.962 us. Results /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/merged/REPORT.md and DSpark.html. No PR or push.",
+      "checkpoint_at": "2026-12-27T05:05:01Z",
+      "released_at": "2026-12-27T05:17:15Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "Local only perf/a5-overlap-4051-1227 ab567dac0 on merged #4051 72f4b7b91 with #3933-style Graph binding and rejection cleanup. Independent review, 100 host test executables, 43 sim cases passed. All A5DT 0,1 serial tasks complete and released. Merged vs final online gap -25.188 us, AICore +43.746 us, cycle +19.698 us. Matched-plan gap -26.720 us, AICore -9.875 us, cycle -37.962 us. Results /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/merged/REPORT.md and DSpark.html. No PR or push.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
