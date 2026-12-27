@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-AA6CE19F54584CC5B5D5D24D",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -520,9 +520,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "69d9f0857ccf4056883ea524ac403c9a",
       "run_id": "WDX-AA6CE19F54584CC5B5D5D24D",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T09:39:15Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-27T09:45:15Z",
+      "disposition": "completed",
+      "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/4059 at 1da7eb589 over 99e3520b4 from original fork. Body verified including A5 DSpark vs #4057, five intervals and limits. Identical diff after #4052, hooks and 3 affected suites passed. CI 52089826595 started, no initial review comments. Publication only, no merge.",
+      "finish": {
+        "checkpoint": "Published https://github.com/hw-native-sys/simpler/pull/4059 at 1da7eb589 over 99e3520b4 from original fork. Body verified including A5 DSpark vs #4057, five intervals and limits. Identical diff after #4052, hooks and 3 affected suites passed. CI 52089826595 started, no initial review comments. Publication only, no merge.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
