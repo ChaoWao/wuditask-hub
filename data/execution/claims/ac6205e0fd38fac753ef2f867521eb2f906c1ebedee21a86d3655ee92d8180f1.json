@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-A825DEB903EE4EC88DA7DAEA",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -500,9 +500,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "f8367ab4b76e41b98b42947171fc0d19",
       "run_id": "WDX-A825DEB903EE4EC88DA7DAEA",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T08:42:00Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-27T09:06:44Z",
+      "disposition": "completed",
+      "checkpoint": "Rebased local perf/a5-edges-overlap-1227 on #4057 6bbe46d0c, optimization 088a38a60 plus test adaptation 56ca1fdbc. 124 host tests pass. DSpark A5DT 0,1 ABBA fixed PGO verified 72/72 prequeued, matched outputs. Gap 109.278 to 83.918 us, executor prep saves 23.346 us and AICore mean 8744.001 to 8734.218 us. Local report dspark-edges-1227/REPORT.md. No push.",
+      "finish": {
+        "checkpoint": "Rebased local perf/a5-edges-overlap-1227 on #4057 6bbe46d0c, optimization 088a38a60 plus test adaptation 56ca1fdbc. 124 host tests pass. DSpark A5DT 0,1 ABBA fixed PGO verified 72/72 prequeued, matched outputs. Gap 109.278 to 83.918 us, executor prep saves 23.346 us and AICore mean 8744.001 to 8734.218 us. Local report dspark-edges-1227/REPORT.md. No push.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
