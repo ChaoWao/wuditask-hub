@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABZYhWJw",
-  "current": "WDX-E4280ACD45F3455BBDA415DA",
+  "current": null,
   "runs": {
     "WDX-E4280ACD45F3455BBDA415DA": {
       "actor_id": "26245345",
@@ -11,11 +11,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "054b81eeba054f0092d1643096a1e92c",
       "run_id": "WDX-E4280ACD45F3455BBDA415DA",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T09:50:52Z",
       "receipts": {},
-      "checkpoint": "Posted and verified #3933 comment 8117334756. Local one-shot watcher ~/.local/state/simpler-close-3933-after-4059/follow.py only closes unchanged #3933 after GitHub confirms #4059 merged into main. Review of #4059 is read-only.",
-      "checkpoint_at": "2026-12-27T09:56:57Z"
+      "checkpoint": "#4059 merged 749c401327a4ae66d7420f278890656373c2de7d. #3933 closed 2026-12-27T10:08:17Z. Comment 8117334756.",
+      "checkpoint_at": "2026-12-27T09:56:57Z",
+      "released_at": "2026-12-27T10:10:02Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "#4059 merged 749c401327a4ae66d7420f278890656373c2de7d. #3933 closed 2026-12-27T10:08:17Z. Comment 8117334756.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
