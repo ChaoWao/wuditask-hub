@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-72F3069F403B4A1BA2C4C6F4",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -479,11 +479,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "eb19ee64a73c43b9aa0d03dbe5fb08be",
       "run_id": "WDX-72F3069F403B4A1BA2C4C6F4",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T07:00:26Z",
       "receipts": {},
-      "checkpoint": "RunWall-only PR #4055 at 6c4110454 (base 2f24f9611) with hooks and 36 focused CPU targets passed, verified open CI started. Startup overlap remains local at 742cc1c8e. DSpark A5DT cards 0,1 online comparison 36 pairs, 109.543 to 83.338 us with matched RunWall. Fixed-input and trace collection underway. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-runwall-1227.",
-      "checkpoint_at": "2026-12-27T07:32:38Z"
+      "checkpoint": "RunWall PR #4055, 6c4110454, verified CI 52075329638 successful including A3 and A5 onboard and framework. A6 HBG cross-compiled only. Timing-only 074fa6a86 differs from PR only in comments. Local A5 optimization 742cc1c8e was not published. A5DT 0,1 verified 14 serial DSpark tasks with 252 transitions. Fixed-input 36/36 paired AICore gaps shorter 110.125 to 84.708 us, preparation 71.743 to 46.738 us. Scope ended without merge. Results /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-runwall-1227/runwall.md.",
+      "checkpoint_at": "2026-12-27T07:32:38Z",
+      "released_at": "2026-12-27T07:52:25Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "RunWall PR #4055, 6c4110454, verified CI 52075329638 successful including A3 and A5 onboard and framework. A6 HBG cross-compiled only. Timing-only 074fa6a86 differs from PR only in comments. Local A5 optimization 742cc1c8e was not published. A5DT 0,1 verified 14 serial DSpark tasks with 252 transitions. Fixed-input 36/36 paired AICore gaps shorter 110.125 to 84.708 us, preparation 71.743 to 46.738 us. Scope ended without merge. Results /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-runwall-1227/runwall.md.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
