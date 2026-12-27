@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABptMqZQ",
-  "current": "WDX-974C71C0BC124F238DE2C864",
+  "current": null,
   "runs": {
     "WDX-C88479BF7E784AAF810E3D3A": {
       "actor_id": "26245345",
@@ -438,9 +438,17 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "657c1cdd56604499bf79230da75db95d",
       "run_id": "WDX-974C71C0BC124F238DE2C864",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-27T01:43:09Z",
-      "receipts": {}
+      "receipts": {},
+      "released_at": "2026-12-27T04:08:59Z",
+      "disposition": "completed",
+      "checkpoint": "DSpark A5DT ablation and requested PR publication completed. https://github.com/hw-native-sys/simpler/pull/4051 at e48bac2e981782c8aa1787b0f04c0d06749c8fde on da825d06d, single commit. 93 CPU UT, normal A5sim wheel and Graph suites passed. Hardware pre-rebase 5a8559a40. Fixed PGO +1.25us, samples +11.41us, address +0.58us, gp1 setup failure kept. Standard CI started at https://github.com/hw-native-sys/simpler/actions/runs/52054455576. No device tasks running. Local evidence in /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-pr-1227 and sibling dspark-ablation-1227.",
+      "finish": {
+        "checkpoint": "DSpark A5DT ablation and requested PR publication completed. https://github.com/hw-native-sys/simpler/pull/4051 at e48bac2e981782c8aa1787b0f04c0d06749c8fde on da825d06d, single commit. 93 CPU UT, normal A5sim wheel and Graph suites passed. Hardware pre-rebase 5a8559a40. Fixed PGO +1.25us, samples +11.41us, address +0.58us, gp1 setup failure kept. Standard CI started at https://github.com/hw-native-sys/simpler/actions/runs/52054455576. No device tasks running. Local evidence in /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-pr-1227 and sibling dspark-ablation-1227.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
