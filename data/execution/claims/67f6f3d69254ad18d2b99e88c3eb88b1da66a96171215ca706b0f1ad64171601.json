@@ -1,0 +1,19 @@
+{
+  "actor_id": "26245345",
+  "task_id": "PR_kwDORCBKLM8AAAABZYhWJw",
+  "current": "WDX-E4280ACD45F3455BBDA415DA",
+  "runs": {
+    "WDX-E4280ACD45F3455BBDA415DA": {
+      "actor_id": "26245345",
+      "login": "ChaoWao",
+      "task_id": "PR_kwDORCBKLM8AAAABZYhWJw",
+      "url": "https://github.com/hw-native-sys/simpler/pull/3933",
+      "environment": "ec879f7c149b43f5976c316bc381c277",
+      "session": "054b81eeba054f0092d1643096a1e92c",
+      "run_id": "WDX-E4280ACD45F3455BBDA415DA",
+      "state": "active",
+      "acquired_at": "2026-12-27T09:50:52Z",
+      "receipts": {}
+    }
+  }
+}
