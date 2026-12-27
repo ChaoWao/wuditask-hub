@@ -461,8 +461,8 @@
       "state": "active",
       "acquired_at": "2026-12-27T04:35:12Z",
       "receipts": {},
-      "checkpoint": "Local branch perf/a5-overlap-1227 4ecdb5743 on #4051 e48bac2e9 includes #3933 + Calendar bound correction, early order and shell work. 100 relevant C++ targets and normal commit hooks passed. Only root running A5DT 0,1 via task-submit under /data/disk3/wangchao/dspark-overlap-1227-01a0b398. main da825d06d and previous preflight corrected to model-reg. Original 1st task task_20261227_124036_186306416613. See /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/PLAN.md. Local only.",
-      "checkpoint_at": "2026-12-27T04:44:39Z"
+      "checkpoint": "After #4051 merged with URMA changes at 72f4b7b91, integrated and tested cleanup on gate rejection in ab567dac0 on perf/a5-overlap-4051-1227. Original trial branch perf/a5-overlap-1227 4ecdb5743 retained. WDX owner only submits on A5DT 0,1 serial. Original ABC CBA online complete with gaps 116.867,108.499,83.141 us. Original fixed + profile queue serial active; merged runs in separate directory -merged planned BC CB + fixed and profiles after previous finishes. Local data /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/PLAN.md. Do not push.",
+      "checkpoint_at": "2026-12-27T05:05:01Z"
     }
   }
 }
