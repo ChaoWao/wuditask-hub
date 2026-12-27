@@ -460,7 +460,9 @@
       "run_id": "WDX-82297C5023A74DEC917EFF26",
       "state": "active",
       "acquired_at": "2026-12-27T04:35:12Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Local branch perf/a5-overlap-1227 4ecdb5743 on #4051 e48bac2e9 includes #3933 + Calendar bound correction, early order and shell work. 100 relevant C++ targets and normal commit hooks passed. Only root running A5DT 0,1 via task-submit under /data/disk3/wangchao/dspark-overlap-1227-01a0b398. main da825d06d and previous preflight corrected to model-reg. Original 1st task task_20261227_124036_186306416613. See /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-overlap-1227/PLAN.md. Local only.",
+      "checkpoint_at": "2026-12-27T04:44:39Z"
     }
   }
 }
