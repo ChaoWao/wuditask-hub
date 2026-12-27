@@ -482,8 +482,8 @@
       "state": "active",
       "acquired_at": "2026-12-27T07:00:26Z",
       "receipts": {},
-      "checkpoint": "Uniform callback timing 074fa6a86 on main 2f24f9611, approved locally. Optimization ab567dac0 reapplied patch-identical onto this as 742cc1c8e, no push. 36 focused and 123 combined CPU test targets passed, A6 HBG AICPU linked offline. A5DT 0,1 DSpark resident testing underway in /data/disk3/wangchao/dspark-runwall-1227-01a0b398. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-runwall-1227.",
-      "checkpoint_at": "2026-12-27T07:11:54Z"
+      "checkpoint": "RunWall-only PR #4055 at 6c4110454 (base 2f24f9611) with hooks and 36 focused CPU targets passed, verified open CI started. Startup overlap remains local at 742cc1c8e. DSpark A5DT cards 0,1 online comparison 36 pairs, 109.543 to 83.338 us with matched RunWall. Fixed-input and trace collection underway. Evidence /data/wcwxy/.codex/visualizations/2026/09/18/01a0b398-a87c-7391-8a19-86d3493522c3/dspark-runwall-1227.",
+      "checkpoint_at": "2026-12-27T07:32:38Z"
     }
   }
 }
