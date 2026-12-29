@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-29T08:28:04Z",
       "receipts": {},
-      "checkpoint": "fb68af3d7 on fix/4118-local-group-dispatch. Precommit & CTest 550/550, A5 two-card timeout isolation and held success/failure plus retained windows and resident Group passed. B8 sync and ordinary A1 agree. ABBA series queued. No PR publication.",
-      "checkpoint_at": "2026-12-29T09:03:49Z"
+      "checkpoint": "User explicitly requests push and PR with measurement misses. A5 DFX-off same-card B8 replay completed, ordinary 211.16 to 186.22 us, resident 229.69 to 182.11 us, both 0/18 under 120. All 8 passes byte-equal to sync. Checking separate Host captures and final CPU tests.",
+      "checkpoint_at": "2026-12-29T09:16:14Z"
     }
   }
 }
