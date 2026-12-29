@@ -13,7 +13,9 @@
       "run_id": "WDX-B94D3EF27ED5412A8D74C4B2",
       "state": "active",
       "acquired_at": "2026-12-29T08:28:04Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "Local Group dispatch implemented with regression coverage. 217 scheduler cases passed. Blocked COUNTER timeout observed on A5 and simulator, verifying teardown. Located matching B8 two-card fixture and staged private benchmark copies.",
+      "checkpoint_at": "2026-12-29T08:50:43Z"
     }
   }
 }
