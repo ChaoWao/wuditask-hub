@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-29T13:33:33Z",
       "receipts": {},
-      "checkpoint": "用户已确认统一逐卡、Group 和混合调度。已复现旧行为并完成开发，18 个调度用例各 100 轮通过。正在检查全量 C++ 和扩展 Worker/L3 回归。",
-      "checkpoint_at": "2026-12-29T13:56:58Z"
+      "checkpoint": "PR #4124 单提交 27b83fb00 已推送。三种本地提交统一，修正单卡同步拒绝后继续下发，550 项 C++ 和 pre-commit 通过，20 项调度测试各 100 轮通过。当前等待最终 Worker、模拟和 GitHub CI。",
+      "checkpoint_at": "2026-12-29T14:03:00Z"
     }
   }
 }
