@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "I_kwDORCBKLM8AAAABtlMwHA",
-  "current": "WDX-B94D3EF27ED5412A8D74C4B2",
+  "current": null,
   "runs": {
     "WDX-B94D3EF27ED5412A8D74C4B2": {
       "actor_id": "26245345",
@@ -11,11 +11,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "398ce466760540f299127b9d60fb75c7",
       "run_id": "WDX-B94D3EF27ED5412A8D74C4B2",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-29T08:28:04Z",
       "receipts": {},
-      "checkpoint": "Pushed bc562154c after a test-only upstream rebase. Published #4124 with 72 ABBA windows and both misses. 550 C++ tests passed on rebased commit. Checking Python CPU retries and review/CI.",
-      "checkpoint_at": "2026-12-29T09:25:22Z"
+      "checkpoint": "Pushed bc562154c as https://github.com/hw-native-sys/simpler/pull/4124. First-frame permission and failure handling tested on A5 with 550 C++ passes and 12233 Python passes including retries, 72 skipped. ABBA mean stage 5 improved 11.8% and 20.7%, 0/18 met 120 us per mode, first communication wait unmeasured. Detailed measurements in PR. Docs build succeeded, detect-changes and pre-commit queued, CodeRabbit running, review required. Issue remains open. No pending local or device jobs.",
+      "checkpoint_at": "2026-12-29T09:25:22Z",
+      "released_at": "2026-12-29T09:28:53Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "Pushed bc562154c as https://github.com/hw-native-sys/simpler/pull/4124. First-frame permission and failure handling tested on A5 with 550 C++ passes and 12233 Python passes including retries, 72 skipped. ABBA mean stage 5 improved 11.8% and 20.7%, 0/18 met 120 us per mode, first communication wait unmeasured. Detailed measurements in PR. Docs build succeeded, detect-changes and pre-commit queued, CodeRabbit running, review required. Issue remains open. No pending local or device jobs.",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
