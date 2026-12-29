@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-29T13:33:33Z",
       "receipts": {},
-      "checkpoint": "4fdf94b7c pushed after original review and rebase onto c70289fd4. Four-target repro and recovery retry regression checked. The review was edited in parallel and now requests independent dispatch for all local singles as well. Confirming this change in scope with user. Replies and resolution of verified findings authorized.",
-      "checkpoint_at": "2026-12-29T13:44:20Z"
+      "checkpoint": "用户已确认统一逐卡、Group 和混合调度。已复现旧行为并完成开发，18 个调度用例各 100 轮通过。正在检查全量 C++ 和扩展 Worker/L3 回归。",
+      "checkpoint_at": "2026-12-29T13:56:58Z"
     }
   }
 }
