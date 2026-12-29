@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-29T08:28:04Z",
       "receipts": {},
-      "checkpoint": "Local Group dispatch implemented with regression coverage. 217 scheduler cases passed. Blocked COUNTER timeout observed on A5 and simulator, verifying teardown. Located matching B8 two-card fixture and staged private benchmark copies.",
-      "checkpoint_at": "2026-12-29T08:50:43Z"
+      "checkpoint": "fb68af3d7 on fix/4118-local-group-dispatch. Precommit & CTest 550/550, A5 two-card timeout isolation and held success/failure plus retained windows and resident Group passed. B8 sync and ordinary A1 agree. ABBA series queued. No PR publication.",
+      "checkpoint_at": "2026-12-29T09:03:49Z"
     }
   }
 }
