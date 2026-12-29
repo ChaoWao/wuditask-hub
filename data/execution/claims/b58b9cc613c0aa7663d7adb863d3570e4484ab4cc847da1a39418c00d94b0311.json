@@ -14,8 +14,8 @@
       "state": "active",
       "acquired_at": "2026-12-29T13:33:33Z",
       "receipts": {},
-      "checkpoint": "PR #4124 单提交 27b83fb00 已推送。三种本地提交统一，修正单卡同步拒绝后继续下发，550 项 C++ 和 pre-commit 通过，20 项调度测试各 100 轮通过。当前等待最终 Worker、模拟和 GitHub CI。",
-      "checkpoint_at": "2026-12-29T14:03:00Z"
+      "checkpoint": "PR #4124 已回复全部已验证意见并解决行内线程。线上 ut 的四项失败已修复并在单提交 a0753a6c3 推送，四例各 8 轮通过。最新本地 CPU 2573 项、双卡模拟两项和适用 pre-commit 通过，等待工作流 52538712018。",
+      "checkpoint_at": "2026-12-29T14:17:35Z"
     }
   }
 }
