@@ -13,7 +13,9 @@
       "run_id": "WDX-FFCD28258BB94986BEBB4B82",
       "state": "active",
       "acquired_at": "2026-12-29T13:33:33Z",
-      "receipts": {}
+      "receipts": {},
+      "checkpoint": "4fdf94b7c pushed after original review and rebase onto c70289fd4. Four-target repro and recovery retry regression checked. The review was edited in parallel and now requests independent dispatch for all local singles as well. Confirming this change in scope with user. Replies and resolution of verified findings authorized.",
+      "checkpoint_at": "2026-12-29T13:44:20Z"
     }
   }
 }
