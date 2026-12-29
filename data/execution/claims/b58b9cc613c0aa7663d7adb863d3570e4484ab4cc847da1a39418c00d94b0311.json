@@ -1,7 +1,7 @@
 {
   "actor_id": "26245345",
   "task_id": "PR_kwDORCBKLM8AAAABbJmXUg",
-  "current": "WDX-FFCD28258BB94986BEBB4B82",
+  "current": null,
   "runs": {
     "WDX-FFCD28258BB94986BEBB4B82": {
       "actor_id": "26245345",
@@ -11,11 +11,18 @@
       "environment": "ec879f7c149b43f5976c316bc381c277",
       "session": "44dcdaedf8da4b02bdcccd7ee9ec45f4",
       "run_id": "WDX-FFCD28258BB94986BEBB4B82",
-      "state": "active",
+      "state": "released",
       "acquired_at": "2026-12-29T13:33:33Z",
       "receipts": {},
-      "checkpoint": "PR #4124 已回复全部已验证意见并解决行内线程。线上 ut 的四项失败已修复并在单提交 a0753a6c3 推送，四例各 8 轮通过。最新本地 CPU 2573 项、双卡模拟两项和适用 pre-commit 通过，等待工作流 52538712018。",
-      "checkpoint_at": "2026-12-29T14:17:35Z"
+      "checkpoint": "PR #4124 已合并 273b229a1，最终 head a0753a6c3。统一逐卡、Group、混合入队，补齐失败回收和新标记重试。已处理全部评审意见，行内线程已解决。4 项 CPU CI 失败已修复，最终 17 项通过，deploy 与 CodeRabbit 按策略跳过。本地 550 项 C++、2573 项 Python、两项 A5 模拟通过。早期双卡 ABBA 未达 120 µs，首个通信等待仍待 #4118 跟踪。",
+      "checkpoint_at": "2026-12-29T14:17:35Z",
+      "released_at": "2026-12-29T15:03:35Z",
+      "disposition": "completed",
+      "finish": {
+        "checkpoint": "PR #4124 已合并 273b229a1，最终 head a0753a6c3。统一逐卡、Group、混合入队，补齐失败回收和新标记重试。已处理全部评审意见，行内线程已解决。4 项 CPU CI 失败已修复，最终 17 项通过，deploy 与 CodeRabbit 按策略跳过。本地 550 项 C++、2573 项 Python、两项 A5 模拟通过。早期双卡 ABBA 未达 120 µs，首个通信等待仍待 #4118 跟踪。",
+        "outcome": "completed"
+      },
+      "stop_verified": false
     }
   }
 }
